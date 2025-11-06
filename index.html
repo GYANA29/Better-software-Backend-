@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Comments</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 800px; margin: 2rem auto; }
+      .row { display: flex; gap: 8px; }
+      ul { padding-left: 1rem; }
+      li { display: flex; align-items: center; gap: 8px; }
+      input[type="text"] { padding: 6px; }
+      button { padding: 6px 10px; }
+    </style>
+  </head>
+  <body>
+    <h1>Task Comments</h1>
+    <div class="row">
+      <input id="taskTitle" type="text" placeholder="Task title" value="Demo Task" />
+      <button id="createTaskBtn">Create Task</button>
+    </div>
+    <div id="taskInfo" style="margin-top: 16px; display: none;"></div>
+    <hr />
+    <h2>Comments</h2>
+    <div class="row">
+      <input id="author" type="text" placeholder="Author" />
+      <input id="content" type="text" placeholder="Comment content" style="flex:1;" />
+      <button id="addCommentBtn">Add</button>
+    </div>
+    <ul id="comments"></ul>
+
+    <script src="/static/main.js"></script>
+  </body>
+  </html>
+
+
